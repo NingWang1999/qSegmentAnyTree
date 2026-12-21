@@ -1,0 +1,8 @@
+{
+    "type": "Standard",
+    "name": "SegmentAnyTreeV2 · 单木分割与拆分",
+    "icon": ":/qSegmentAnyTreeReview/tree.svg",
+    "description": "树干点选裁剪、整片分割、按树号分色与拆分 · SegmentAnyTreeV2 (FOR-instance v3)",
+    "authors": [{"name": "qSegmentAnyTree"}],
+    "references": [{"text": "Wielgosz, Puliti & Astrup (2026) · SegmentAnyTreeV2", "url": "https://arxiv.org/abs/2606.08206"}]
+}
