@@ -4,7 +4,7 @@
 
 **[下载 Windows x64 安装包](https://github.com/NingWang1999/qSegmentAnyTree/releases/latest)** · [使用记录与问题反馈](https://github.com/NingWang1999/qSegmentAnyTree/issues)
 
-仓库为私有仓库。请先登录获邀的 GitHub 账号并接受邀请。在 Releases 的 Assets 下下载 **qSegmentAnyTree-v1.0.0-Windows-x64.zip**。GitHub 自动生成的 Source code 压缩包中没有 DLL 和 CUDA 扩展。
+在 Releases 的 Assets 下下载 **qSegmentAnyTree-v1.0.0-Windows-x64.zip**。GitHub 自动生成的 Source code 压缩包中没有 DLL 和 CUDA 扩展。
 
 ## 选一个入口
 
